@@ -1,0 +1,14 @@
+{
+  "code": 200,
+  "playlist": [
+    {
+      "id": 111,
+      "name": "夜间驾驶",
+      "coverImgUrl": "https://example.invalid/cover-night.jpg",
+      "trackCount": 18,
+      "userId": 10001,
+      "privacy": 0,
+      "subscribed": false
+    }
+  ]
+}

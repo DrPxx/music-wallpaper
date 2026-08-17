@@ -1,0 +1,37 @@
+{
+  "code": 200,
+  "playlist": {
+    "id": 444,
+    "name": "Mixed Titles 混合",
+    "trackCount": 3,
+    "tracks": [
+      {
+        "id": 9001,
+        "name": "Midnight Drive",
+        "al": {
+          "id": 501,
+          "name": "Night Roads",
+          "picUrl": "https://example.invalid/album-a.jpg"
+        },
+        "ar": [{ "name": "Lumen" }]
+      },
+      {
+        "id": 9002,
+        "name": "江上灯",
+        "al": {
+          "id": 502,
+          "name": "江上",
+          "picUrl": "https://example.invalid/album-b.jpg"
+        },
+        "ar": [{ "name": "青石" }]
+      },
+      {
+        "id": 9003,
+        "name": "Untitled",
+        "al": { "id": 503, "name": "Unknown", "picUrl": null },
+        "ar": []
+      }
+    ],
+    "trackIds": [{ "id": 9001 }, { "id": 9002 }, { "id": 9003 }]
+  }
+}

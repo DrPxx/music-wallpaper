@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "tauri-app",
+  "productName": "辑墙",
   "version": "0.1.0",
   "identifier": "com.musicwallpaper.app",
   "build": {
@@ -12,24 +12,57 @@
   "app": {
     "windows": [
       {
-        "title": "tauri-app",
+        "label": "control",
+        "title": "辑墙",
+        "width": 1180,
+        "height": 760,
+        "minWidth": 760,
+        "minHeight": 560,
+        "resizable": true,
+        "decorations": true,
+        "visible": true
+      },
+      {
+        "label": "wallpaper",
+        "title": "辑墙壁纸",
+        "url": "index.html?window=wallpaper",
         "width": 800,
-        "height": 600
+        "height": 600,
+        "visible": false,
+        "decorations": false,
+        "transparent": false,
+        "resizable": false,
+        "skipTaskbar": true,
+        "shadow": false,
+        "focus": false,
+        "visibleOnAllWorkspaces": true
       }
     ],
     "security": {
-      "csp": null
+      "csp": "default-src 'self'; img-src 'self' asset: http://asset.localhost blob: data: https://*.music.126.net https://p1.music.126.net https://p2.music.126.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src ipc: http://ipc.localhost http://localhost:1420 ws://localhost:1421",
+      "assetProtocol": {
+        "enable": true,
+        "scope": ["$APPDATA/**", "$RESOURCE/**"]
+      }
     }
   },
   "bundle": {
     "active": true,
-    "targets": "all",
+    "targets": ["nsis"],
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
       "icons/128x128@2x.png",
       "icons/icon.icns",
       "icons/icon.ico"
-    ]
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "displayLanguageSelector": false
+      }
+    },
+    "longDescription": "辑墙把你的网易云歌单变成 Windows 动态专辑墙壁纸。登录凭据只保存在本机系统凭据存储中，封面缓存在本地。卸载前请先在应用内退出登录以清除凭据；是否删除本地封面缓存由你自行决定。",
+    "shortDescription": "把网易云歌单铺成 Windows 动态专辑墙"
   }
 }

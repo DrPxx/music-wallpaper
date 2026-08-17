@@ -1,0 +1,45 @@
+{
+  "code": 200,
+  "playlist": [
+    {
+      "id": 111,
+      "name": "夜间驾驶",
+      "coverImgUrl": "https://example.invalid/cover-night.jpg",
+      "trackCount": 18,
+      "userId": 10001,
+      "privacy": 0,
+      "subscribed": false,
+      "creator": { "userId": 10001, "nickname": "fixture-user" }
+    },
+    {
+      "id": 222,
+      "name": "私密草稿",
+      "coverImgUrl": "https://example.invalid/cover-private.jpg",
+      "trackCount": 6,
+      "userId": 10001,
+      "privacy": 10,
+      "subscribed": false,
+      "creator": { "userId": 10001, "nickname": "fixture-user" }
+    },
+    {
+      "id": 333,
+      "name": "收藏的英伦下午",
+      "coverImgUrl": "https://example.invalid/cover-sub.jpg",
+      "trackCount": 42,
+      "userId": 20002,
+      "privacy": 0,
+      "subscribed": true,
+      "creator": { "userId": 20002, "nickname": "other-user" }
+    },
+    {
+      "id": 444,
+      "name": "Mixed Titles 混合",
+      "coverImgUrl": "https://example.invalid/cover-mix.jpg",
+      "trackCount": 3,
+      "userId": 10001,
+      "privacy": 0,
+      "subscribed": false,
+      "creator": { "userId": 10001, "nickname": "fixture-user" }
+    }
+  ]
+}

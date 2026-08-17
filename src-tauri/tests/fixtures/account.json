@@ -1,0 +1,9 @@
+{
+  "code": 200,
+  "profile": {
+    "userId": 10001,
+    "nickname": "fixture-user",
+    "avatarUrl": "https://example.invalid/avatar.jpg"
+  },
+  "account": { "id": 10001 }
+}

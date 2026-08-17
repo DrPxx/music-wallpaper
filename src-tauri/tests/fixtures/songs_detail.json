@@ -1,0 +1,15 @@
+{
+  "code": 200,
+  "songs": [
+    {
+      "id": 9001,
+      "name": "Midnight Drive",
+      "al": {
+        "id": 501,
+        "name": "Night Roads",
+        "picUrl": "https://example.invalid/album-a.jpg"
+      },
+      "ar": [{ "name": "Lumen" }]
+    }
+  ]
+}
